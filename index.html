@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- Mobile Web App / Add to Home Screen Meta Tags (iOS & Android) -->
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="مراجعة القدرات" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#090d16" />
+  <meta name="description" content="جدول متابعة مراجعة اختبار القدرات المحوسب (17 - 23 ديسمبر 2026) مع عداد تنازلي ومزامنة حية." />
+
+  <title>خطة مراجعة القدرات | 17 - 23 ديسمبر 2026</title>
+
+  <!-- Inline SVG App Icon & Web App Manifest (Zero external files needed for GitHub Pages) -->
+  <link id="app-favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='28' fill='%230b1120'/%3E%3Crect x='6' y='6' width='116' height='116' rx='24' fill='none' stroke='url(%23g)' stroke-width='4' opacity='0.6'/%3E%3Cpath d='M42 66l15 15 30-34' fill='none' stroke='url(%23g)' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link id="apple-touch-icon" rel="apple-touch-icon" href="" />
+  <link id="pwa-manifest" rel="manifest" href="" />
+
+  <!-- Google Fonts: Tajawal -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet" />
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Tajawal', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            surface: {
+              950: '#070b14',
+              900: '#0b1120',
+              800: '#11192c',
+              700: '#19233b',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    body {
+      font-family: 'Tajawal', system-ui, sans-serif;
+      background-color: #070b14;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -15%, rgba(56, 189, 248, 0.14), transparent),
+        radial-gradient(ellipse 60% 45% at 10% 25%, rgba(99, 102, 241, 0.10), transparent),
+        radial-gradient(ellipse 50% 40% at 90% 80%, rgba(16, 185, 129, 0.07), transparent);
+      color: #f1f5f9;
+      min-height: 100dvh;
+      padding-bottom: env(safe-area-inset-bottom, 24px);
+    }
+
+    /* Hide scrollbars cleanly for horizontal day navigator */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Custom smooth checkbox animation */
+    .task-checkbox {
+      transition: all 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .task-item.completed .task-checkbox {
+      transform: scale(1.04);
+    }
+    .task-item.completed .task-text {
+      text-decoration: line-through;
+      color: #64748b;
+    }
+
+    @keyframes popIn {
+      0% { opacity: 0; transform: translateY(8px) scale(0.98); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .animate-pop-in {
+      animation: popIn 0.22s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-sky-500/30 selection:text-sky-100">
+
+  <!-- Top Sticky Summary & Progress Bar -->
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-surface-950/85 backdrop-blur-xl supports-[backdrop-filter]:bg-surface-950/75">
+    <div class="mx-auto max-w-4xl px-4 py-3 sm:px-6">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <div class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-400/20 to-indigo-500/20 border border-sky-400/30 text-sky-300 shadow-inner">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <h1 class="text-base font-extrabold tracking-tight text-white sm:text-lg leading-tight">
+              جدول مراجعة القدرات
+            </h1>
+            <p class="text-[11px] text-slate-400 sm:text-xs">
+              17 – 23 ديسمبر 2026 • الاختبار الخميس 8:00 ص
+            </p>
+          </div>
+        </div>
+
+        <!-- Sync Status & Reset Controls -->
+        <div class="flex items-center gap-2">
+          <button
+            id="sync-status-btn"
+            type="button"
+            title="حالة المزامنة"
+            class="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-medium text-slate-300 transition hover:bg-white/10 active:scale-95"
+          >
+            <span id="sync-dot" class="h-2 w-2 rounded-full bg-amber-400"></span>
+            <span id="sync-label">حفظ محلي</span>
+          </button>
+
+          <button
+            id="open-reset-btn"
+            type="button"
+            class="inline-flex items-center gap-1 rounded-full border border-rose-500/25 bg-rose-500/10 px-2.5 py-1 text-[11px] font-semibold text-rose-300 transition hover:bg-rose-500/20 active:scale-95"
+          >
+            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+            </svg>
+            <span>تصفير</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Live Overall Progress Bar -->
+      <div class="mt-3">
+        <div class="mb-1.5 flex items-center justify-between text-xs">
+          <div class="flex items-center gap-2">
+            <span class="font-bold text-slate-200">الإنجاز الكلي</span>
+            <span id="overall-count" class="rounded-md bg-white/5 px-1.5 py-0.5 text-[11px] font-medium text-slate-300 tabular-nums">0 / 19 مهمة</span>
+          </div>
+          <span id="overall-percent" class="text-sm font-extrabold text-sky-400 tabular-nums">0%</span>
+        </div>
+        <div class="h-2.5 w-full overflow-hidden rounded-full bg-slate-800/90 p-0.5 ring-1 ring-white/5">
+          <div
+            id="overall-progress-bar"
+            class="h-full rounded-full bg-gradient-to-l from-emerald-400 via-sky-400 to-indigo-500 transition-all duration-500 ease-out"
+            style="width: 0%"
+          ></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-4xl px-4 pt-4 pb-16 sm:px-6">
+
+    <!-- Countdown Timer Card -->
+    <section aria-label="العداد التنازلي للاختبار" class="relative overflow-hidden rounded-2xl border border-sky-400/20 bg-gradient-to-br from-surface-800/95 via-surface-900/95 to-indigo-950/50 p-4 shadow-xl shadow-black/30 sm:p-5">
+      <div class="pointer-events-none absolute -left-10 -top-10 h-36 w-36 rounded-full bg-sky-500/10 blur-2xl"></div>
+      <div class="pointer-events-none absolute -bottom-10 -right-10 h-36 w-36 rounded-full bg-indigo-500/10 blur-2xl"></div>
+
+      <div class="relative flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <div class="inline-flex items-center gap-1.5 rounded-full border border-sky-400/25 bg-sky-400/10 px-2.5 py-0.5 text-[11px] font-bold text-sky-300">
+            <span class="relative flex h-2 w-2">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-sky-400"></span>
+            </span>
+            العد التنازلي للاختبار
+          </div>
+          <h2 class="mt-2 text-base font-bold text-white sm:text-lg">
+            الخميس 24 ديسمبر 2026 — الساعة 8:00 صباحاً
+          </h2>
+          <p id="countdown-subtitle" class="mt-0.5 text-xs text-slate-400">
+            بتوقيت المملكة العربية السعودية • استثمر كل ساعة بذكاء وهدوء
+          </p>
+        </div>
+
+        <!-- Timer Boxes (LTR order inside box grid or natural Arabic grid) -->
+        <div id="countdown-grid" class="grid grid-cols-4 gap-2 sm:gap-2.5">
+          <div class="flex flex-col items-center justify-center rounded-xl border border-white/10 bg-surface-950/70 px-2.5 py-2.5 backdrop-blur-sm min-w-[64px]">
+            <span id="cd-days" class="text-xl font-extrabold text-white tabular-nums sm:text-2xl">00</span>
+            <span class="text-[11px] font-medium text-slate-400">يوم</span>
+          </div>
+          <div class="flex flex-col items-center justify-center rounded-xl border border-white/10 bg-surface-950/70 px-2.5 py-2.5 backdrop-blur-sm min-w-[64px]">
+            <span id="cd-hours" class="text-xl font-extrabold text-sky-300 tabular-nums sm:text-2xl">00</span>
+            <span class="text-[11px] font-medium text-slate-400">ساعة</span>
+          </div>
+          <div class="flex flex-col items-center justify-center rounded-xl border border-white/10 bg-surface-950/70 px-2.5 py-2.5 backdrop-blur-sm min-w-[64px]">
+            <span id="cd-minutes" class="text-xl font-extrabold text-indigo-300 tabular-nums sm:text-2xl">00</span>
+            <span class="text-[11px] font-medium text-slate-400">دقيقة</span>
+          </div>
+          <div class="flex flex-col items-center justify-center rounded-xl border border-white/10 bg-surface-950/70 px-2.5 py-2.5 backdrop-blur-sm min-w-[64px]">
+            <span id="cd-seconds" class="text-xl font-extrabold text-emerald-300 tabular-nums sm:text-2xl">00</span>
+            <span class="text-[11px] font-medium text-slate-400">ثانية</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quant vs Verbal Quick Breakdown -->
+      <div class="relative mt-4 grid grid-cols-2 gap-2 border-t border-white/10 pt-3 sm:grid-cols-3">
+        <div class="flex items-center justify-between rounded-xl bg-white/[0.03] px-3 py-2 border border-white/5">
+          <span class="text-xs font-medium text-sky-300">إنجاز الكمي</span>
+          <span id="stat-quant" class="text-xs font-bold text-white tabular-nums">0/0</span>
+        </div>
+        <div class="flex items-center justify-between rounded-xl bg-white/[0.03] px-3 py-2 border border-white/5">
+          <span class="text-xs font-medium text-violet-300">إنجاز اللفظي</span>
+          <span id="stat-verbal" class="text-xs font-bold text-white tabular-nums">0/0</span>
+        </div>
+        <div class="col-span-2 flex items-center justify-between rounded-xl bg-white/[0.03] px-3 py-2 border border-white/5 sm:col-span-1">
+          <span class="text-xs font-medium text-emerald-300">الأيام المكتملة</span>
+          <span id="stat-days" class="text-xs font-bold text-white tabular-nums">0/7</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filters & Quick Day Navigation -->
+    <section class="mt-4 space-y-2.5">
+      <!-- Category / Status Filter Chips -->
+      <div class="flex items-center justify-between gap-2 overflow-x-auto no-scrollbar pb-0.5">
+        <div class="flex items-center gap-1.5" role="tablist" aria-label="تصفية المهام">
+          <button data-filter="all" class="filter-btn active rounded-xl border border-sky-400/40 bg-sky-500/20 px-3 py-1.5 text-xs font-bold text-sky-200 transition">
+            الكل
+          </button>
+          <button data-filter="كمي" class="filter-btn rounded-xl border border-white/10 bg-surface-800/80 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:bg-surface-700">
+            كمي فقط
+          </button>
+          <button data-filter="لفظي" class="filter-btn rounded-xl border border-white/10 bg-surface-800/80 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:bg-surface-700">
+            لفظي فقط
+          </button>
+          <button data-filter="pending" class="filter-btn rounded-xl border border-white/10 bg-surface-800/80 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:bg-surface-700">
+            المتبقية
+          </button>
+        </div>
+
+        <button
+          id="open-add-modal-btn"
+          type="button"
+          class="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-gradient-to-l from-sky-500 to-indigo-500 px-3.5 py-1.5 text-xs font-bold text-white shadow-lg shadow-sky-500/20 transition hover:brightness-110 active:scale-95"
+        >
+          <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+          </svg>
+          <span>إضافة مهمة</span>
+        </button>
+      </div>
+
+      <!-- Quick Day Pills -->
+      <nav id="day-pills" aria-label="التنقل السريع للأيام" class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1">
+        <!-- Populated by JS -->
+      </nav>
+    </section>
+
+    <!-- Days Schedule List -->
+    <section id="days-container" class="mt-4 space-y-4">
+      <!-- Populated by JS -->
+    </section>
+
+    <!-- Footer Note -->
+    <footer class="mt-10 text-center text-xs text-slate-500">
+      <p>بالتوفيق في اختبار القدرات المحوسب — فالك الـ 100 بإذن الله</p>
+    </footer>
+  </main>
+
+  <!-- Add Task Modal -->
+  <div id="add-modal" class="fixed inset-0 z-50 hidden items-end justify-center bg-black/70 p-0 backdrop-blur-sm sm:items-center sm:p-4" role="dialog" aria-modal="true" aria-labelledby="add-modal-title">
+    <div class="w-full max-w-md rounded-t-3xl border border-white/10 bg-surface-800 p-5 shadow-2xl sm:rounded-2xl animate-pop-in">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <h3 id="add-modal-title" class="text-base font-bold text-white">إضافة مهمة جديدة</h3>
+        <button id="close-add-modal" type="button" class="rounded-lg p-1.5 text-slate-400 hover:bg-white/10 hover:text-white">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="add-task-form" class="mt-4 space-y-4">
+        <div>
+          <label for="task-day-select" class="mb-1.5 block text-xs font-semibold text-slate-300">اليوم</label>
+          <select id="task-day-select" class="w-full rounded-xl border border-white/10 bg-surface-900 px-3 py-2.5 text-sm text-white focus:border-sky-400 focus:outline-none focus:ring-1 focus:ring-sky-400">
+            <!-- Populated by JS -->
+          </select>
+        </div>
+
+        <div>
+          <label class="mb-1.5 block text-xs font-semibold text-slate-300">التصنيف</label>
+          <div class="grid grid-cols-3 gap-2">
+            <label class="cursor-pointer">
+              <input type="radio" name="task-category" value="كمي" class="peer sr-only" checked />
+              <div class="rounded-xl border border-white/10 bg-surface-900 py-2 text-center text-xs font-bold text-slate-300 transition peer-checked:border-sky-400 peer-checked:bg-sky-500/20 peer-checked:text-sky-200">
+                كمي
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="task-category" value="لفظي" class="peer sr-only" />
+              <div class="rounded-xl border border-white/10 bg-surface-900 py-2 text-center text-xs font-bold text-slate-300 transition peer-checked:border-violet-400 peer-checked:bg-violet-500/20 peer-checked:text-violet-200">
+                لفظي
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="task-category" value="عام" class="peer sr-only" />
+              <div class="rounded-xl border border-white/10 bg-surface-900 py-2 text-center text-xs font-bold text-slate-300 transition peer-checked:border-amber-400 peer-checked:bg-amber-500/20 peer-checked:text-amber-200">
+                عام / مراجعة
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div>
+          <label for="task-text-input" class="mb-1.5 block text-xs font-semibold text-slate-300">تفاصيل المهمة</label>
+          <textarea
+            id="task-text-input"
+            rows="3"
+            required
+            placeholder="مثال: حل 30 سؤال هندسة من تجميعات المنصف"
+            class="w-full rounded-xl border border-white/10 bg-surface-900 px-3 py-2.5 text-sm text-white placeholder-slate-500 focus:border-sky-400 focus:outline-none focus:ring-1 focus:ring-sky-400"
+          ></textarea>
+        </div>
+
+        <div class="flex items-center gap-2 pt-1">
+          <button type="submit" class="flex-1 rounded-xl bg-gradient-to-l from-sky-500 to-indigo-500 py-2.5 text-sm font-bold text-white shadow-lg shadow-sky-500/20 transition hover:brightness-110 active:scale-[0.98]">
+            حفظ المهمة
+          </button>
+          <button type="button" id="cancel-add-modal" class="rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-semibold text-slate-300 hover:bg-white/10">
+            إلغاء
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Reset Confirmation Modal -->
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="reset-modal-title">
+    <div class="w-full max-w-sm rounded-2xl border border-rose-500/25 bg-surface-800 p-5 shadow-2xl animate-pop-in">
+      <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-rose-500/15 text-rose-400">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+        </svg>
+      </div>
+      <h3 id="reset-modal-title" class="mt-3 text-center text-base font-bold text-white">تصفير التقدم؟</h3>
+      <p class="mt-1.5 text-center text-xs leading-relaxed text-slate-400">
+        سيتم إلغاء تحديد جميع المهام المنجزة والبدء من 0%. يمكنك أيضاً اختيار حذف المهام المضافة يدوياً إذا أردت.
+      </p>
+
+      <label class="mt-4 flex cursor-pointer items-center gap-2 rounded-xl border border-white/10 bg-surface-900/80 px-3 py-2.5 text-xs text-slate-300">
+        <input id="reset-include-custom" type="checkbox" class="h-4 w-4 rounded border-slate-600 bg-surface-800 text-rose-500 focus:ring-rose-500" />
+        <span>حذف المهام التي أضفتها يدوياً أيضاً</span>
+      </label>
+
+      <div class="mt-5 flex items-center gap-2">
+        <button id="confirm-reset-btn" type="button" class="flex-1 rounded-xl bg-rose-500 py-2.5 text-sm font-bold text-white shadow-lg shadow-rose-500/25 transition hover:bg-rose-600 active:scale-[0.98]">
+          نعم، صفّر التقدم
+        </button>
+        <button id="cancel-reset-btn" type="button" class="flex-1 rounded-xl border border-white/10 bg-white/5 py-2.5 text-sm font-semibold text-slate-300 hover:bg-white/10">
+          إلغاء
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sync Info Modal -->
+  <div id="sync-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="sync-modal-title">
+    <div class="w-full max-w-md rounded-2xl border border-white/10 bg-surface-800 p-5 shadow-2xl animate-pop-in">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <h3 id="sync-modal-title" class="text-base font-bold text-white">حالة المزامنة السحابية</h3>
+        <button id="close-sync-modal" type="button" class="rounded-lg p-1.5 text-slate-400 hover:bg-white/10 hover:text-white">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="sync-modal-body" class="mt-4 space-y-3 text-xs leading-relaxed text-slate-300">
+        <!-- Populated by JS -->
+      </div>
+      <div class="mt-5 flex justify-end">
+        <button id="ok-sync-modal" type="button" class="rounded-xl bg-white/10 px-4 py-2 text-xs font-bold text-white hover:bg-white/15">
+          حسناً
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 z-50 -translate-x-1/2 translate-y-4 opacity-0 transition-all duration-300">
+    <div class="rounded-full border border-white/15 bg-surface-800/95 px-4 py-2 text-xs font-bold text-white shadow-2xl backdrop-blur-md">
+      <span id="toast-msg">تم الحفظ</span>
+    </div>
+  </div>
+
+  <!-- App Script (ES Module supporting Firebase Firestore v10 + LocalStorage fallback) -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import {
+      getFirestore,
+      doc,
+      onSnapshot,
+      setDoc
+    } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    // =========================================================================
+    // 1. إعدادات المزامنة السحابية (JSONBin.io البسيط أو Firebase Firestore)
+    // =========================================================================
+    // الخيار الأسهل (JSONBin.io):
+    // 1) افتح https://jsonbin.io وسجّل حساباً مجانياً.
+    // 2) اضغط Create a Bin وضع {} ثم انسخ Bin ID و X-Master-Key (أو X-Access-Key).
+    // 3) ضعهما هنا (أو أدخلهما مباشرة من زر "حفظ محلي" داخل الصفحة نفسها!).
+    const jsonbinConfig = {
+      binId: "YOUR_JSONBIN_BIN_ID",
+      apiKey: "YOUR_JSONBIN_API_KEY"
+    };
+
+    // الخيار البديل (Firebase Firestore):
+    // استبدل القيم التالية بقيم مشروعك إذا أردت المزامنة عبر Firebase بدلاً من JSONBin.
+    const firebaseConfig = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+      projectId: "YOUR_PROJECT_ID",
+      storageBucket: "YOUR_PROJECT_ID.appspot.com",
+      messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+      appId: "YOUR_APP_ID"
+    };
+
+    // اسم المستند في Firestore (مجموعة: schedules ، المستند: qudurat-dec-2026)
+    const FIRESTORE_COLLECTION = "schedules";
+    const FIRESTORE_DOC_ID = "qudurat-dec-2026";
+
+    // =========================================================================
+    // 2. بيانات الجدول الأساسية (17 - 23 ديسمبر 2026)
+    // =========================================================================
+    const EXAM_ISO_DATETIME = "2026-12-24T08:00:00+03:00"; // الخميس 24 ديسمبر 8:00 ص بتوقيت السعودية
+    const LOCAL_STORAGE_KEY = "qudurat_tracker_dec2026_v1";
+
+    const DEFAULT_SCHEDULE = [
+      {
+        id: "day-2026-12-17",
+        dateStr: "2026-12-17",
+        dayName: "الخميس",
+        shortLabel: "الخميس 17",
+        fullDateLabel: "الخميس 17 ديسمبر",
+        badge: "البداية والانطلاق",
+        tasks: [
+          {
+            id: "t-1",
+            category: "كمي",
+            place: "فترة البيت - بعد الساعة 2",
+            text: "مراجعة أساسيات المواضيع اللي تلخبطك"
+          },
+          {
+            id: "t-2",
+            category: "لفظي",
+            place: "البيت",
+            text: "بداية الكراش كورس - الجزء الأول (الهدف: إنهاء نصف الكراش كورس)"
+          }
+        ]
+      },
+      {
+        id: "day-2026-12-18",
+        dateStr: "2026-12-18",
+        dayName: "الجمعة",
+        shortLabel: "الجمعة 18",
+        fullDateLabel: "الجمعة 18 ديسمبر",
+        badge: "تثبيت الأساسيات",
+        tasks: [
+          {
+            id: "t-3",
+            category: "كمي",
+            place: "",
+            text: "تكملة مراجعة الأساسيات والأجزاء المتبقية من بنوك المنصف"
+          },
+          {
+            id: "t-4",
+            category: "لفظي",
+            place: "",
+            text: "إنهاء الكراش كورس بالكامل"
+          }
+        ]
+      },
+      {
+        id: "day-2026-12-19",
+        dateStr: "2026-12-19",
+        dayName: "السبت",
+        shortLabel: "السبت 19",
+        fullDateLabel: "السبت 19 ديسمبر",
+        badge: "تقفيل البنوك",
+        tasks: [
+          {
+            id: "t-5",
+            category: "كمي",
+            place: "",
+            text: "تقفيل بنوك المنصف 100%"
+          },
+          {
+            id: "t-6",
+            category: "لفظي",
+            place: "",
+            text: "بداية الملف المؤقت (أول 18–19 قسم) + تدريب من موقع الاختبارات"
+          }
+        ]
+      },
+      {
+        id: "day-2026-12-20",
+        dateStr: "2026-12-20",
+        dayName: "الأحد",
+        shortLabel: "الأحد 20",
+        fullDateLabel: "الأحد 20 ديسمبر",
+        badge: "المدرسة + البيت",
+        tasks: [
+          {
+            id: "t-7",
+            category: "لفظي",
+            place: "المدرسة (ساعتين)",
+            text: "مراجعة أخطاء أمس أو 5–6 أقسام من الملف المؤقت"
+          },
+          {
+            id: "t-8",
+            category: "كمي",
+            place: "البيت",
+            text: "بداية ترند قياس (موقع المنصف) والأسئلة المتكررة"
+          },
+          {
+            id: "t-9",
+            category: "لفظي",
+            place: "البيت",
+            text: "تكملة الملف المؤقت للوصول إلى القسم 37"
+          }
+        ]
+      },
+      {
+        id: "day-2026-12-21",
+        dateStr: "2026-12-21",
+        dayName: "الاثنين",
+        shortLabel: "الاثنين 21",
+        fullDateLabel: "الاثنين 21 ديسمبر",
+        badge: "التركيز العالي",
+        tasks: [
+          {
+            id: "t-10",
+            category: "كمي",
+            place: "المدرسة (ساعتين)",
+            text: "مراجعة قوانين وأفكار سريعة أو أخطاء ترند قياس"
+          },
+          {
+            id: "t-11",
+            category: "كمي",
+            place: "البيت",
+            text: "استكمال ترند قياس والأسئلة المتكررة"
+          },
+          {
+            id: "t-12",
+            category: "لفظي",
+            place: "البيت",
+            text: "إنهاء الـ 55 قسم كاملة من الملف المؤقت"
+          }
+        ]
+      },
+      {
+        id: "day-2026-12-22",
+        dateStr: "2026-12-22",
+        dayName: "الثلاثاء",
+        shortLabel: "الثلاثاء 22",
+        fullDateLabel: "الثلاثاء 22 ديسمبر",
+        badge: "اللمسات الأخيرة",
+        tasks: [
+          {
+            id: "t-13",
+            category: "لفظي",
+            place: "المدرسة (ساعتين)",
+            text: "حل أقسام جديدة من موقع الاختبارات أو مراجعة الأخطاء"
+          },
+          {
+            id: "t-14",
+            category: "كمي",
+            place: "البيت",
+            text: "استكمال وتقفيل ترند قياس + مراجعة الأسئلة التي أخطأت فيها"
+          },
+          {
+            id: "t-15",
+            category: "لفظي",
+            place: "البيت",
+            text: "تدريب مكثف على الأقسام الجديدة + مراجعة أخطاء الملف المؤقت"
+          }
+        ]
+      },
+      {
+        id: "day-2026-12-23",
+        dateStr: "2026-12-23",
+        dayName: "الأربعاء",
+        shortLabel: "الأربعاء 23",
+        fullDateLabel: "الأربعاء 23 ديسمبر",
+        badge: "ليلة الاختبار",
+        isExamEve: true,
+        tasks: [
+          {
+            id: "t-16",
+            category: "عام",
+            place: "المدرسة",
+            text: "مراجعة خفيفة جداً لأهم القوانين أو الأخطاء المتكررة"
+          },
+          {
+            id: "t-17",
+            category: "عام",
+            place: "الظهر / العصر",
+            text: "اختبار محاكاة خفيف أو مراجعة دفتر الأخطاء (كمي + لفظي)"
+          },
+          {
+            id: "t-18",
+            category: "عام",
+            place: "بعد المغرب",
+            text: "إيقاف المذاكرة تماماً وتجهيز الهوية وأغراض الاختبار"
+          },
+          {
+            id: "t-19",
+            category: "عام",
+            place: "المساء",
+            text: "النوم مبكراً للاستيقاظ بتركيز كامل صباح الخميس"
+          }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 3. إدارة الحالة والتخزين (LocalStorage + JSONBin.io / Firebase Firestore)
+    // =========================================================================
+    const JSONBIN_SETTINGS_KEY = "qudurat_jsonbin_settings_v1";
+
+    let state = {
+      completedIds: [],
+      customTasks: {}, // { [dayId]: [{ id, category, text, place, isCustom: true }] }
+      updatedAt: 0
+    };
+
+    let currentFilter = "all"; // 'all' | 'كمي' | 'لفظي' | 'pending'
+    let syncProvider = "local"; // 'local' | 'jsonbin' | 'firebase'
+    let syncMode = "local"; // 'local' | 'connecting' | 'synced' | 'error'
+    let syncErrorMessage = "";
+    let firestoreDocRef = null;
+    let isApplyingRemote = false;
+    let jsonbinHeaderName = "X-Master-Key";
+    let jsonbinPollTimer = null;
+
+    function loadLocalState() {
+      try {
+        const raw = localStorage.getItem(LOCAL_STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          state.completedIds = Array.isArray(parsed.completedIds) ? parsed.completedIds : [];
+          state.customTasks = parsed.customTasks && typeof parsed.customTasks === "object" ? parsed.customTasks : {};
+          state.updatedAt = typeof parsed.updatedAt === "number" ? parsed.updatedAt : 0;
+        }
+      } catch (err) {
+        console.warn("Failed to parse local state:", err);
+      }
+    }
+
+    function saveLocalState() {
+      try {
+        localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.warn("Failed to save local state:", err);
+      }
+    }
+
+    function getActiveJsonbinConfig() {
+      // 1) الإعدادات المكتوبة في index.html
+      if (
+        jsonbinConfig.binId &&
+        !jsonbinConfig.binId.startsWith("YOUR_") &&
+        jsonbinConfig.apiKey &&
+        !jsonbinConfig.apiKey.startsWith("YOUR_")
+      ) {
+        return { binId: jsonbinConfig.binId.trim(), apiKey: jsonbinConfig.apiKey.trim(), source: "code" };
+      }
+      // 2) الإعدادات المحفوظة من نافذة المزامنة داخل المتصفح
+      try {
+        const raw = localStorage.getItem(JSONBIN_SETTINGS_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed?.binId && parsed?.apiKey) {
+            return { binId: parsed.binId.trim(), apiKey: parsed.apiKey.trim(), source: "browser" };
+          }
+        }
+      } catch {
+        // ignore
+      }
+      return null;
+    }
+
+    async function jsonbinFetch(url, options = {}) {
+      const cfg = getActiveJsonbinConfig();
+      if (!cfg) throw new Error("JSONBin غير مهيأ");
+
+      const buildHeaders = (headerName) => ({
+        ...(options.headers || {}),
+        [headerName]: cfg.apiKey
+      });
+
+      let res = await fetch(url, { ...options, headers: buildHeaders(jsonbinHeaderName) });
+      if (res.status === 401 || res.status === 403) {
+        const altHeader = jsonbinHeaderName === "X-Master-Key" ? "X-Access-Key" : "X-Master-Key";
+        const retry = await fetch(url, { ...options, headers: buildHeaders(altHeader) });
+        if (retry.ok) {
+          jsonbinHeaderName = altHeader;
+          return retry;
+        }
+      }
+      return res;
+    }
+
+    async function pullJsonbin(silent = false) {
+      const cfg = getActiveJsonbinConfig();
+      if (!cfg) return;
+      try {
+        if (!silent && syncMode !== "synced") setSyncStatus("connecting");
+        const res = await jsonbinFetch(`https://api.jsonbin.io/v3/b/${encodeURIComponent(cfg.binId)}/latest?meta=false`);
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+        const remote = await res.json();
+        const remoteHasData = remote && Array.isArray(remote.completedIds);
+
+        if (!remoteHasData) {
+          // أول مرة: نرفع الحالة المحلية لتهيئة الـ Bin
+          await pushJsonbin();
+          setSyncStatus("synced");
+          return;
+        }
+
+        const remoteUpdatedAt = typeof remote.updatedAt === "number" ? remote.updatedAt : 0;
+        if (remoteUpdatedAt > state.updatedAt) {
+          isApplyingRemote = true;
+          state.completedIds = remote.completedIds;
+          state.customTasks = remote.customTasks && typeof remote.customTasks === "object" ? remote.customTasks : {};
+          state.updatedAt = remoteUpdatedAt;
+          saveLocalState();
+          renderAll();
+          isApplyingRemote = false;
+        } else if (state.updatedAt > remoteUpdatedAt && state.updatedAt > 0) {
+          await pushJsonbin();
+        }
+        setSyncStatus("synced");
+      } catch (err) {
+        console.error("JSONBin pull error:", err);
+        setSyncStatus("error", err?.message || "تعذر الاتصال بـ JSONBin");
+      }
+    }
+
+    async function pushJsonbin() {
+      const cfg = getActiveJsonbinConfig();
+      if (!cfg) return;
+      const res = await jsonbinFetch(`https://api.jsonbin.io/v3/b/${encodeURIComponent(cfg.binId)}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          completedIds: state.completedIds,
+          customTasks: state.customTasks,
+          updatedAt: state.updatedAt
+        })
+      });
+      if (!res.ok) {
+        throw new Error(`HTTP ${res.status}`);
+      }
+    }
+
+    async function persistState() {
+      state.updatedAt = Date.now();
+      saveLocalState();
+
+      if (isApplyingRemote) return;
+
+      if (syncProvider === "firebase" && firestoreDocRef) {
+        try {
+          await setDoc(firestoreDocRef, {
+            completedIds: state.completedIds,
+            customTasks: state.customTasks,
+            updatedAt: state.updatedAt
+          });
+          setSyncStatus("synced");
+        } catch (err) {
+          console.error("Firestore write error:", err);
+          setSyncStatus("error", err?.message || "تعذر الحفظ في السحابة");
+          showToast("تم الحفظ محلياً (تعذرت المزامنة السحابية)");
+        }
+      } else if (syncProvider === "jsonbin" && getActiveJsonbinConfig()) {
+        try {
+          await pushJsonbin();
+          setSyncStatus("synced");
+        } catch (err) {
+          console.error("JSONBin write error:", err);
+          setSyncStatus("error", err?.message || "تعذر الحفظ في JSONBin");
+          showToast("تم الحفظ محلياً (تعذرت المزامنة السحابية)");
+        }
+      }
+    }
+
+    function isFirebaseConfigured() {
+      return (
+        firebaseConfig.apiKey &&
+        !firebaseConfig.apiKey.startsWith("YOUR_") &&
+        firebaseConfig.projectId &&
+        !firebaseConfig.projectId.startsWith("YOUR_")
+      );
+    }
+
+    function initCloudSync() {
+      clearInterval(jsonbinPollTimer);
+
+      if (isFirebaseConfigured()) {
+        syncProvider = "firebase";
+        try {
+          setSyncStatus("connecting");
+          const app = initializeApp(firebaseConfig);
+          const db = getFirestore(app);
+          firestoreDocRef = doc(db, FIRESTORE_COLLECTION, FIRESTORE_DOC_ID);
+
+          onSnapshot(
+            firestoreDocRef,
+            (snapshot) => {
+              if (!snapshot.exists()) {
+                setDoc(firestoreDocRef, {
+                  completedIds: state.completedIds,
+                  customTasks: state.customTasks,
+                  updatedAt: state.updatedAt || Date.now()
+                }).catch((err) => console.error("Initial Firestore seed error:", err));
+                setSyncStatus("synced");
+                return;
+              }
+
+              const remote = snapshot.data();
+              isApplyingRemote = true;
+              state.completedIds = Array.isArray(remote.completedIds) ? remote.completedIds : [];
+              state.customTasks = remote.customTasks && typeof remote.customTasks === "object" ? remote.customTasks : {};
+              state.updatedAt = typeof remote.updatedAt === "number" ? remote.updatedAt : Date.now();
+              saveLocalState();
+              renderAll();
+              isApplyingRemote = false;
+              setSyncStatus("synced");
+            },
+            (error) => {
+              console.error("Firestore snapshot error:", error);
+              setSyncStatus("error", error?.message || "خطأ في الاتصال بـ Firestore");
+            }
+          );
+        } catch (err) {
+          console.error("Firebase init failed:", err);
+          setSyncStatus("error", err?.message || "إعدادات Firebase غير صالحة");
+        }
+        return;
+      }
+
+      if (getActiveJsonbinConfig()) {
+        syncProvider = "jsonbin";
+        pullJsonbin(false);
+        jsonbinPollTimer = setInterval(() => {
+          if (document.visibilityState === "visible") {
+            pullJsonbin(true);
+          }
+        }, 15000);
+        return;
+      }
+
+      syncProvider = "local";
+      setSyncStatus("local");
+    }
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible" && syncProvider === "jsonbin") {
+        pullJsonbin(true);
+      }
+    });
+
+    function setSyncStatus(mode, errorMsg = "") {
+      syncMode = mode;
+      syncErrorMessage = errorMsg;
+      const dot = document.getElementById("sync-dot");
+      const label = document.getElementById("sync-label");
+
+      dot.className = "h-2 w-2 rounded-full";
+      if (mode === "synced") {
+        dot.classList.add("bg-emerald-400", "shadow-[0_0_8px_rgba(52,211,153,0.8)]");
+        label.textContent = "مزامنة حية";
+      } else if (mode === "connecting") {
+        dot.classList.add("bg-sky-400", "animate-pulse");
+        label.textContent = "جاري الاتصال...";
+      } else if (mode === "error") {
+        dot.classList.add("bg-rose-400");
+        label.textContent = "محلي (تعذر الربط)";
+      } else {
+        dot.classList.add("bg-amber-400");
+        label.textContent = "حفظ محلي";
+      }
+    }
+
+    // =========================================================================
+    // 4. دوال مساعدة للوقت والتواريخ والألوان
+    // =========================================================================
+    function getSaudiDateString() {
+      try {
+        const parts = new Intl.DateTimeFormat("en-CA", {
+          timeZone: "Asia/Riyadh",
+          year: "numeric",
+          month: "2-digit",
+          day: "2-digit"
+        }).formatToParts(new Date());
+        const y = parts.find((p) => p.type === "year")?.value;
+        const m = parts.find((p) => p.type === "month")?.value;
+        const d = parts.find((p) => p.type === "day")?.value;
+        return `${y}-${m}-${d}`;
+      } catch {
+        return new Date().toISOString().slice(0, 10);
+      }
+    }
+
+    function getAllTasksForDay(day) {
+      const customs = Array.isArray(state.customTasks[day.id]) ? state.customTasks[day.id] : [];
+      return [
+        ...day.tasks.map((t) => ({ ...t, isCustom: false })),
+        ...customs.map((t) => ({ ...t, isCustom: true }))
+      ];
+    }
+
+    function getCategoryStyle(category) {
+      if (category === "كمي") {
+        return {
+          pill: "border-sky-400/30 bg-sky-500/15 text-sky-300",
+          checkRing: "border-sky-400/50 peer-checked:border-sky-400",
+          checkFill: "bg-sky-500"
+        };
+      }
+      if (category === "لفظي") {
+        return {
+          pill: "border-violet-400/30 bg-violet-500/15 text-violet-300",
+          checkRing: "border-violet-400/50",
+          checkFill: "bg-violet-500"
+        };
+      }
+      return {
+        pill: "border-amber-400/30 bg-amber-500/15 text-amber-300",
+        checkRing: "border-amber-400/50",
+        checkFill: "bg-amber-500"
+      };
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    // =========================================================================
+    // 5. العداد التنازلي للاختبار
+    // =========================================================================
+    function updateCountdown() {
+      const target = new Date(EXAM_ISO_DATETIME).getTime();
+      const now = Date.now();
+      const diff = target - now;
+
+      const daysEl = document.getElementById("cd-days");
+      const hoursEl = document.getElementById("cd-hours");
+      const minsEl = document.getElementById("cd-minutes");
+      const secsEl = document.getElementById("cd-seconds");
+      const subtitleEl = document.getElementById("countdown-subtitle");
+
+      if (diff <= 0) {
+        daysEl.textContent = "00";
+        hoursEl.textContent = "00";
+        minsEl.textContent = "00";
+        secsEl.textContent = "00";
+        subtitleEl.textContent = "حان موعد الاختبار! توكل على الله وفالك التوفيق والـ 100";
+        subtitleEl.classList.remove("text-slate-400");
+        subtitleEl.classList.add("text-emerald-300", "font-bold");
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+      const mins = Math.floor((diff / (1000 * 60)) % 60);
+      const secs = Math.floor((diff / 1000) % 60);
+
+      daysEl.textContent = String(days).padStart(2, "0");
+      hoursEl.textContent = String(hours).padStart(2, "0");
+      minsEl.textContent = String(mins).padStart(2, "0");
+      secsEl.textContent = String(secs).padStart(2, "0");
+    }
+
+    // =========================================================================
+    // 6. العرض والتحديث الحي (Render)
+    // =========================================================================
+    function renderAll() {
+      const completedSet = new Set(state.completedIds);
+      const todayStr = getSaudiDateString();
+
+      let totalTasks = 0;
+      let totalDone = 0;
+      let quantTotal = 0;
+      let quantDone = 0;
+      let verbalTotal = 0;
+      let verbalDone = 0;
+      let completedDays = 0;
+
+      // حساب الإحصائيات أولاً
+      DEFAULT_SCHEDULE.forEach((day) => {
+        const tasks = getAllTasksForDay(day);
+        let dayDone = 0;
+
+        tasks.forEach((t) => {
+          const isDone = completedSet.has(t.id);
+          totalTasks++;
+          if (isDone) {
+            totalDone++;
+            dayDone++;
+          }
+          if (t.category === "كمي") {
+            quantTotal++;
+            if (isDone) quantDone++;
+          } else if (t.category === "لفظي") {
+            verbalTotal++;
+            if (isDone) verbalDone++;
+          }
+        });
+
+        if (tasks.length > 0 && dayDone === tasks.length) {
+          completedDays++;
+        }
+      });
+
+      const pct = totalTasks === 0 ? 0 : Math.round((totalDone / totalTasks) * 100);
+      document.getElementById("overall-count").textContent = `${totalDone} / ${totalTasks} مهمة`;
+      document.getElementById("overall-percent").textContent = `${pct}%`;
+      document.getElementById("overall-progress-bar").style.width = `${pct}%`;
+
+      document.getElementById("stat-quant").textContent = `${quantDone}/${quantTotal}`;
+      document.getElementById("stat-verbal").textContent = `${verbalDone}/${verbalTotal}`;
+      document.getElementById("stat-days").textContent = `${completedDays}/${DEFAULT_SCHEDULE.length}`;
+
+      // تحديث شريط التنقل السريع للأيام
+      const pillsEl = document.getElementById("day-pills");
+      pillsEl.innerHTML = DEFAULT_SCHEDULE.map((day) => {
+        const tasks = getAllTasksForDay(day);
+        const dayDone = tasks.filter((t) => completedSet.has(t.id)).length;
+        const allDone = tasks.length > 0 && dayDone === tasks.length;
+        const isToday = day.dateStr === todayStr;
+
+        let pillClass = "border-white/10 bg-surface-800/80 text-slate-300 hover:bg-surface-700";
+        if (allDone) {
+          pillClass = "border-emerald-400/35 bg-emerald-500/15 text-emerald-200";
+        } else if (isToday) {
+          pillClass = "border-sky-400/45 bg-sky-500/15 text-sky-200";
+        }
+
+        return `
+          <a href="#${day.id}" class="inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold transition ${pillClass}">
+            ${isToday ? '<span class="h-1.5 w-1.5 rounded-full bg-sky-400"></span>' : ""}
+            <span>${escapeHTML(day.shortLabel)}</span>
+            <span class="text-[10px] opacity-80 tabular-nums">${dayDone}/${tasks.length}</span>
+          </a>
+        `;
+      }).join("");
+
+      // عرض بطاقات الأيام والمهام
+      const daysContainer = document.getElementById("days-container");
+      daysContainer.innerHTML = DEFAULT_SCHEDULE.map((day) => {
+        const allDayTasks = getAllTasksForDay(day);
+        const dayDoneCount = allDayTasks.filter((t) => completedSet.has(t.id)).length;
+        const dayTotalCount = allDayTasks.length;
+        const dayPct = dayTotalCount === 0 ? 0 : Math.round((dayDoneCount / dayTotalCount) * 100);
+        const isDayComplete = dayTotalCount > 0 && dayDoneCount === dayTotalCount;
+        const isToday = day.dateStr === todayStr;
+
+        const filteredTasks = allDayTasks.filter((t) => {
+          if (currentFilter === "كمي") return t.category === "كمي";
+          if (currentFilter === "لفظي") return t.category === "لفظي";
+          if (currentFilter === "pending") return !completedSet.has(t.id);
+          return true;
+        });
+
+        let cardBorder = "border-white/10 bg-surface-800/75";
+        if (isDayComplete) {
+          cardBorder = "border-emerald-500/35 bg-surface-800/80 shadow-[0_0_25px_-12px_rgba(16,185,129,0.4)]";
+        } else if (isToday) {
+          cardBorder = "border-sky-400/40 bg-surface-800/90 shadow-[0_0_25px_-12px_rgba(56,189,248,0.45)]";
+        } else if (day.isExamEve) {
+          cardBorder = "border-amber-400/25 bg-surface-800/80";
+        }
+
+        const tasksHtml = filteredTasks.length
+          ? filteredTasks
+              .map((task) => {
+                const checked = completedSet.has(task.id);
+                const catStyle = getCategoryStyle(task.category);
+                return `
+                  <div
+                    class="task-item group flex items-start gap-3 rounded-xl border px-3 py-3 transition ${
+                      checked
+                        ? "completed border-white/5 bg-surface-900/45"
+                        : "border-white/10 bg-surface-900/75 hover:border-white/20 hover:bg-surface-900"
+                    }"
+                  >
+                    <button
+                      type="button"
+                      data-toggle-id="${escapeHTML(task.id)}"
+                      aria-pressed="${checked}"
+                      aria-label="${checked ? "إلغاء إتمام المهمة" : "تحديد المهمة كمكتملة"}"
+                      class="task-checkbox mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-lg border-2 transition ${
+                        checked
+                          ? "border-emerald-400 bg-emerald-500 text-surface-950 shadow-sm shadow-emerald-500/30"
+                          : "border-slate-500/70 bg-surface-950/60 hover:border-sky-400"
+                      }"
+                    >
+                      ${
+                        checked
+                          ? '<svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>'
+                          : ""
+                      }
+                    </button>
+
+                    <div
+                      data-toggle-id="${escapeHTML(task.id)}"
+                      class="min-w-0 flex-1 cursor-pointer select-none"
+                    >
+                      <div class="mb-1 flex flex-wrap items-center gap-1.5">
+                        <span class="inline-flex items-center rounded-md border px-2 py-0.5 text-[11px] font-bold ${catStyle.pill}">
+                          ${escapeHTML(task.category)}
+                        </span>
+                        ${
+                          task.place
+                            ? `<span class="inline-flex items-center rounded-md bg-white/5 px-2 py-0.5 text-[11px] font-medium text-slate-300">${escapeHTML(task.place)}</span>`
+                            : ""
+                        }
+                        ${
+                          task.isCustom
+                            ? `<span class="inline-flex items-center rounded-md bg-indigo-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-300">مهمة مضافة</span>`
+                            : ""
+                        }
+                      </div>
+                      <p class="task-text text-sm font-medium leading-relaxed text-slate-100">
+                        ${escapeHTML(task.text)}
+                      </p>
+                    </div>
+
+                    ${
+                      task.isCustom
+                        ? `
+                          <button
+                            type="button"
+                            data-delete-day="${escapeHTML(day.id)}"
+                            data-delete-id="${escapeHTML(task.id)}"
+                            title="حذف المهمة"
+                            aria-label="حذف المهمة"
+                            class="mt-0.5 shrink-0 rounded-lg p-1.5 text-slate-500 transition hover:bg-rose-500/15 hover:text-rose-400 active:scale-95"
+                          >
+                            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                              <path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                            </svg>
+                          </button>
+                        `
+                        : ""
+                    }
+                  </div>
+                `;
+              })
+              .join("")
+          : `
+            <div class="rounded-xl border border-dashed border-white/10 bg-surface-900/30 py-4 text-center text-xs text-slate-500">
+              ${currentFilter === "pending" ? "أنجزت جميع مهام هذا اليوم!" : "لا توجد مهام مطابقة للتصفية الحالية في هذا اليوم"}
+            </div>
+          `;
+
+        return `
+          <article id="${day.id}" class="scroll-mt-32 rounded-2xl border p-4 transition sm:p-5 ${cardBorder}">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <h3 class="text-base font-extrabold text-white sm:text-lg">
+                  ${escapeHTML(day.fullDateLabel)}
+                </h3>
+                ${
+                  isToday
+                    ? '<span class="rounded-full bg-sky-500/20 px-2.5 py-0.5 text-[11px] font-bold text-sky-300 ring-1 ring-sky-400/30">اليوم</span>'
+                    : ""
+                }
+                <span class="rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
+                  day.isExamEve
+                    ? "bg-amber-500/15 text-amber-300 ring-1 ring-amber-400/25"
+                    : "bg-white/5 text-slate-400"
+                }">
+                  ${escapeHTML(day.badge)}
+                </span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="rounded-lg px-2.5 py-1 text-xs font-extrabold tabular-nums ${
+                  isDayComplete
+                    ? "bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-400/30"
+                    : "bg-white/5 text-slate-300"
+                }">
+                  ${dayDoneCount}/${dayTotalCount}
+                </span>
+                <button
+                  type="button"
+                  data-quick-add-day="${escapeHTML(day.id)}"
+                  title="إضافة مهمة لهذا اليوم"
+                  class="inline-flex items-center gap-1 rounded-lg border border-white/10 bg-white/5 px-2.5 py-1 text-xs font-semibold text-slate-300 transition hover:bg-white/10 hover:text-white active:scale-95"
+                >
+                  <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                  </svg>
+                  <span class="hidden sm:inline">مهمة</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Per-day mini progress bar -->
+            <div class="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-surface-950/80">
+              <div
+                class="h-full rounded-full transition-all duration-500 ${
+                  isDayComplete
+                    ? "bg-emerald-400"
+                    : "bg-gradient-to-l from-sky-400 to-indigo-500"
+                }"
+                style="width: ${dayPct}%"
+              ></div>
+            </div>
+
+            <div class="mt-3.5 space-y-2.5">
+              ${tasksHtml}
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // =========================================================================
+    // 7. التفاعلات (Toggle, Add, Delete, Reset, Filter)
+    // =========================================================================
+    async function toggleTask(taskId) {
+      const idx = state.completedIds.indexOf(taskId);
+      if (idx === -1) {
+        state.completedIds.push(taskId);
+      } else {
+        state.completedIds.splice(idx, 1);
+      }
+      renderAll();
+      await persistState();
+    }
+
+    async function addCustomTask(dayId, category, text) {
+      const trimmed = text.trim();
+      if (!trimmed) return;
+
+      if (!Array.isArray(state.customTasks[dayId])) {
+        state.customTasks[dayId] = [];
+      }
+      const newTask = {
+        id: `custom-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+        category,
+        place: "",
+        text: trimmed,
+        isCustom: true
+      };
+      state.customTasks[dayId].push(newTask);
+      renderAll();
+      showToast("تمت إضافة المهمة بنجاح");
+      await persistState();
+    }
+
+    async function deleteCustomTask(dayId, taskId) {
+      if (Array.isArray(state.customTasks[dayId])) {
+        state.customTasks[dayId] = state.customTasks[dayId].filter((t) => t.id !== taskId);
+      }
+      state.completedIds = state.completedIds.filter((id) => id !== taskId);
+      renderAll();
+      showToast("تم حذف المهمة");
+      await persistState();
+    }
+
+    async function resetProgress(includeCustom) {
+      state.completedIds = [];
+      if (includeCustom) {
+        state.customTasks = {};
+      }
+      renderAll();
+      showToast("تم تصفير التقدم");
+      await persistState();
+    }
+
+    // =========================================================================
+    // 8. النوافذ المنبثقة والتنبيهات (Modals & Toast)
+    // =========================================================================
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toast-msg").textContent = message;
+      toast.classList.remove("opacity-0", "translate-y-4");
+      toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-4");
+        toast.classList.remove("opacity-100", "translate-y-0");
+      }, 2400);
+    }
+
+    const addModal = document.getElementById("add-modal");
+    const daySelect = document.getElementById("task-day-select");
+    const taskInput = document.getElementById("task-text-input");
+
+    function populateDaySelect() {
+      daySelect.innerHTML = DEFAULT_SCHEDULE.map(
+        (d) => `<option value="${escapeHTML(d.id)}">${escapeHTML(d.fullDateLabel)}</option>`
+      ).join("");
+    }
+
+    function openAddModal(preselectDayId = null) {
+      if (preselectDayId) {
+        daySelect.value = preselectDayId;
+      } else {
+        const today = getSaudiDateString();
+        const todayDay = DEFAULT_SCHEDULE.find((d) => d.dateStr === today);
+        if (todayDay) daySelect.value = todayDay.id;
+      }
+      taskInput.value = "";
+      addModal.classList.remove("hidden");
+      addModal.classList.add("flex");
+      setTimeout(() => taskInput.focus(), 60);
+    }
+
+    function closeAddModal() {
+      addModal.classList.add("hidden");
+      addModal.classList.remove("flex");
+    }
+
+    const resetModal = document.getElementById("reset-modal");
+    function openResetModal() {
+      document.getElementById("reset-include-custom").checked = false;
+      resetModal.classList.remove("hidden");
+      resetModal.classList.add("flex");
+    }
+    function closeResetModal() {
+      resetModal.classList.add("hidden");
+      resetModal.classList.remove("flex");
+    }
+
+    const syncModal = document.getElementById("sync-modal");
+    function openSyncModal() {
+      const body = document.getElementById("sync-modal-body");
+      const activeJb = getActiveJsonbinConfig();
+
+      let statusBanner = "";
+      if (syncMode === "synced") {
+        statusBanner = `
+          <div class="rounded-xl border border-emerald-500/25 bg-emerald-500/10 p-3 text-emerald-200">
+            <strong>متصل ومزامن بنجاح!</strong> (${syncProvider === "firebase" ? "Firebase Firestore" : "JSONBin.io"})
+          </div>
+        `;
+      } else if (syncMode === "error") {
+        statusBanner = `
+          <div class="rounded-xl border border-rose-500/25 bg-rose-500/10 p-3 text-rose-200">
+            <strong>تعذرت المزامنة:</strong> ${escapeHTML(syncErrorMessage)}<br/>
+            <span class="text-slate-300">بياناتك محفوظة محلياً ولن تضيع.</span>
+          </div>
+        `;
+      } else {
+        statusBanner = `
+          <div class="rounded-xl border border-amber-500/25 bg-amber-500/10 p-3 text-amber-200">
+            <strong>وضع التخزين المحلي (LocalStorage) نشط حالياً.</strong>
+          </div>
+        `;
+      }
+
+      const jsonbinFormHtml = syncProvider === "firebase"
+        ? `<p class="text-slate-400">مسار Firestore: <code dir="ltr" class="rounded bg-black/30 px-1.5 py-0.5 text-sky-300">${FIRESTORE_COLLECTION}/${FIRESTORE_DOC_ID}</code></p>`
+        : `
+          <div class="space-y-2.5 rounded-xl border border-white/10 bg-surface-900/70 p-3">
+            <p class="font-bold text-slate-200">ربط المزامنة عبر JSONBin.io (مباشرة هنا):</p>
+            <p class="text-[11px] text-slate-400">أدخل Bin ID و API Key هنا في الجوال واللابتوب (أو ضعهما داخل <code dir="ltr" class="text-sky-300">index.html</code>).</p>
+            <div>
+              <label for="jb-bin-id" class="mb-1 block text-[11px] text-slate-400">Bin ID</label>
+              <input id="jb-bin-id" dir="ltr" type="text" value="${escapeHTML(activeJb?.binId || "")}" placeholder="6761..." class="w-full rounded-lg border border-white/10 bg-surface-950 px-2.5 py-1.5 text-xs text-white focus:border-sky-400 focus:outline-none" />
+            </div>
+            <div>
+              <label for="jb-api-key" class="mb-1 block text-[11px] text-slate-400">Master Key أو Access Key</label>
+              <input id="jb-api-key" dir="ltr" type="password" value="${escapeHTML(activeJb?.apiKey || "")}" placeholder="$2a$10$..." class="w-full rounded-lg border border-white/10 bg-surface-950 px-2.5 py-1.5 text-xs text-white focus:border-sky-400 focus:outline-none" />
+            </div>
+            <div class="flex items-center gap-2 pt-1">
+              <button id="save-jb-btn" type="button" class="flex-1 rounded-lg bg-sky-500 px-3 py-1.5 text-xs font-bold text-white hover:bg-sky-400">حفظ وربط</button>
+              ${activeJb && activeJb.source === "browser" ? '<button id="clear-jb-btn" type="button" class="rounded-lg border border-rose-500/30 bg-rose-500/10 px-3 py-1.5 text-xs font-semibold text-rose-300 hover:bg-rose-500/20">فصل</button>' : ""}
+              ${syncProvider === "jsonbin" ? '<button id="refresh-jb-btn" type="button" class="rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:bg-white/10">تحديث الآن</button>' : ""}
+            </div>
+          </div>
+        `;
+
+      body.innerHTML = statusBanner + jsonbinFormHtml;
+
+      const saveBtn = document.getElementById("save-jb-btn");
+      if (saveBtn) {
+        saveBtn.addEventListener("click", () => {
+          const binId = document.getElementById("jb-bin-id").value.trim();
+          const apiKey = document.getElementById("jb-api-key").value.trim();
+          if (!binId || !apiKey) {
+            showToast("أدخل Bin ID و API Key معاً");
+            return;
+          }
+          localStorage.setItem(JSONBIN_SETTINGS_KEY, JSON.stringify({ binId, apiKey }));
+          closeSyncModal();
+          initCloudSync();
+          showToast("جاري الربط والمزامنة...");
+        });
+      }
+
+      const clearBtn = document.getElementById("clear-jb-btn");
+      if (clearBtn) {
+        clearBtn.addEventListener("click", () => {
+          localStorage.removeItem(JSONBIN_SETTINGS_KEY);
+          closeSyncModal();
+          initCloudSync();
+          showToast("تم فصل المزامنة السحابية");
+        });
+      }
+
+      const refreshBtn = document.getElementById("refresh-jb-btn");
+      if (refreshBtn) {
+        refreshBtn.addEventListener("click", async () => {
+          await pullJsonbin(false);
+          showToast("تم تحديث البيانات");
+          closeSyncModal();
+        });
+      }
+
+      syncModal.classList.remove("hidden");
+      syncModal.classList.add("flex");
+    }
+    function closeSyncModal() {
+      syncModal.classList.add("hidden");
+      syncModal.classList.remove("flex");
+    }
+
+    // =========================================================================
+    // 9. تجهيز أيقونة Web App و Manifest ديناميكياً ليعمل في ملف واحد
+    // =========================================================================
+    function setupWebAppAssets() {
+      try {
+        // Generate crisp 180x180 PNG for iOS apple-touch-icon via offscreen canvas
+        const canvas = document.createElement("canvas");
+        canvas.width = 180;
+        canvas.height = 180;
+        const ctx = canvas.getContext("2d");
+        if (ctx) {
+          ctx.fillStyle = "#0b1120";
+          ctx.fillRect(0, 0, 180, 180);
+          const grad = ctx.createLinearGradient(0, 0, 180, 180);
+          grad.addColorStop(0, "#38bdf8");
+          grad.addColorStop(1, "#6366f1");
+          ctx.strokeStyle = grad;
+          ctx.lineWidth = 14;
+          ctx.lineCap = "round";
+          ctx.lineJoin = "round";
+          ctx.beginPath();
+          ctx.moveTo(52, 94);
+          ctx.lineTo(78, 120);
+          ctx.lineTo(130, 62);
+          ctx.stroke();
+
+          const pngUrl = canvas.toDataURL("image/png");
+          document.getElementById("apple-touch-icon").setAttribute("href", pngUrl);
+
+          const manifest = {
+            name: "جدول مراجعة القدرات 2026",
+            short_name: "مراجعة القدرات",
+            start_url: ".",
+            display: "standalone",
+            background_color: "#070b14",
+            theme_color: "#090d16",
+            dir: "rtl",
+            lang: "ar",
+            icons: [
+              {
+                src: pngUrl,
+                sizes: "180x180",
+                type: "image/png"
+              }
+            ]
+          };
+          const manifestBlob = new Blob([JSON.stringify(manifest)], { type: "application/manifest+json" });
+          document.getElementById("pwa-manifest").setAttribute("href", URL.createObjectURL(manifestBlob));
+        }
+      } catch {
+        // Ignore if canvas is restricted
+      }
+    }
+
+    // =========================================================================
+    // 10. ربط الأحداث وتشغيل التطبيق
+    // =========================================================================
+    document.addEventListener("click", (e) => {
+      const toggleTarget = e.target.closest("[data-toggle-id]");
+      if (toggleTarget) {
+        toggleTask(toggleTarget.getAttribute("data-toggle-id"));
+        return;
+      }
+
+      const deleteTarget = e.target.closest("[data-delete-id]");
+      if (deleteTarget) {
+        deleteCustomTask(
+          deleteTarget.getAttribute("data-delete-day"),
+          deleteTarget.getAttribute("data-delete-id")
+        );
+        return;
+      }
+
+      const quickAddTarget = e.target.closest("[data-quick-add-day]");
+      if (quickAddTarget) {
+        openAddModal(quickAddTarget.getAttribute("data-quick-add-day"));
+        return;
+      }
+
+      const filterTarget = e.target.closest(".filter-btn");
+      if (filterTarget) {
+        currentFilter = filterTarget.getAttribute("data-filter");
+        document.querySelectorAll(".filter-btn").forEach((btn) => {
+          const isActive = btn === filterTarget;
+          btn.className = isActive
+            ? "filter-btn active rounded-xl border border-sky-400/40 bg-sky-500/20 px-3 py-1.5 text-xs font-bold text-sky-200 transition"
+            : "filter-btn rounded-xl border border-white/10 bg-surface-800/80 px-3 py-1.5 text-xs font-medium text-slate-300 transition hover:bg-surface-700";
+        });
+        renderAll();
+      }
+    });
+
+    document.getElementById("open-add-modal-btn").addEventListener("click", () => openAddModal());
+    document.getElementById("close-add-modal").addEventListener("click", closeAddModal);
+    document.getElementById("cancel-add-modal").addEventListener("click", closeAddModal);
+    addModal.addEventListener("click", (e) => {
+      if (e.target === addModal) closeAddModal();
+    });
+
+    document.getElementById("add-task-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const dayId = daySelect.value;
+      const category = document.querySelector('input[name="task-category"]:checked')?.value || "عام";
+      const text = taskInput.value;
+      closeAddModal();
+      await addCustomTask(dayId, category, text);
+    });
+
+    document.getElementById("open-reset-btn").addEventListener("click", openResetModal);
+    document.getElementById("cancel-reset-btn").addEventListener("click", closeResetModal);
+    resetModal.addEventListener("click", (e) => {
+      if (e.target === resetModal) closeResetModal();
+    });
+    document.getElementById("confirm-reset-btn").addEventListener("click", async () => {
+      const includeCustom = document.getElementById("reset-include-custom").checked;
+      closeResetModal();
+      await resetProgress(includeCustom);
+    });
+
+    document.getElementById("sync-status-btn").addEventListener("click", openSyncModal);
+    document.getElementById("close-sync-modal").addEventListener("click", closeSyncModal);
+    document.getElementById("ok-sync-modal").addEventListener("click", closeSyncModal);
+    syncModal.addEventListener("click", (e) => {
+      if (e.target === syncModal) closeSyncModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeAddModal();
+        closeResetModal();
+        closeSyncModal();
+      }
+    });
+
+    // Boot
+    setupWebAppAssets();
+    populateDaySelect();
+    loadLocalState();
+    renderAll();
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    initCloudSync();
+  </script>
+</body>
+</html>
